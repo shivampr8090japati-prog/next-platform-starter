@@ -1,40 +1,34 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
+# Logs
+*.log
 
-# testing
-/coverage
+# Temporary files
+*.tmp
+*.swp
+*~
 
-# next.js
-/.next/
-/out/
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-# production
-/build
+# IDE
+.vscode/
+.idea/
 
-# misc
+# OS
 .DS_Store
-*.pem
-
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# local env files
-.env*
-!.env.example
-
-# vercel
-.vercel
-
-# stackbit
-.cache
-.stackbit/cache
-
-# Local Netlify folder
-.netlify
+Thumbs.db
+```
